@@ -1,0 +1,113 @@
+/* ─────────────────────────────────────────────
+   PentaTech — Footer Styles
+   ───────────────────────────────────────────── */
+
+.pt-footer {
+  position: relative;
+  z-index: 1;
+  background: var(--dark-navy);
+  border-top: 1px solid rgba(94, 184, 212, 0.1);
+  padding: 60px;
+}
+
+/* ── Brand block ── */
+.pt-footer__brand h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.pt-footer__brand h3 span {
+  color: var(--gold);
+}
+
+.pt-footer__brand p {
+  font-size: 0.88rem;
+  color: rgba(240, 244, 255, 0.5);
+  line-height: 1.8;
+  max-width: 280px;
+  margin: 0;
+}
+
+/* ── Link columns ── */
+.pt-footer__col h4 {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--sky);
+  margin-bottom: 20px;
+}
+
+.pt-footer__col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.pt-footer__col li {
+  margin-bottom: 12px;
+  font-size: 0.88rem;
+  color: rgba(240, 244, 255, 0.5);
+  transition: color var(--transition-fast);
+  cursor: pointer;
+}
+
+.pt-footer__col li:hover {
+  color: var(--gold);
+}
+
+/* ── Bottom bar ── */
+.pt-footer__bottom {
+  margin-top: 50px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(94, 184, 212, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  color: rgba(240, 244, 255, 0.35);
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+/* ── Social icons ── */
+.pt-footer__socials {
+  display: flex;
+  gap: 12px;
+}
+
+.pt-footer__social-link {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid rgba(94, 184, 212, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  color: rgba(240, 244, 255, 0.5);
+  text-decoration: none;
+}
+
+.pt-footer__social-link:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(201, 146, 42, 0.1);
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .pt-footer {
+    padding: 40px 24px;
+  }
+
+  .pt-footer__bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
